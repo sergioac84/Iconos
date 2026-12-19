@@ -16,7 +16,9 @@
 <p><a id="enlace" href="https://script.google.com/macros/s/AKfycbyhQVyel_THrg7cYEEumTFW-bLIXjzkNs0p71ojcrFIS_-92KZ1gaN5vS3ccF_anTdt/exec">Abrir ahora</a></p>
 <script>
 if (window.navigator.standalone) {
-  location.replace(document.getElementById('enlace').href);
+  var u = document.getElementById('enlace').href;
+  document.body.innerHTML = '<iframe src="' + u + '" style="position:fixed;top:0;left:0;width:100%;height:100%;border:0;background:#0B1230"></iframe>';
+  document.body.style.padding = '0';
 }
 </script>
 </body>
