@@ -8,11 +8,16 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Finanzas">
 <meta name="theme-color" content="#0B1230">
-<style>body{margin:0;background:#0B1230;color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh}a{color:#6FBF9F}</style>
+<style>body{margin:0;background:#0B1230;color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding:30vh 24px 0}a{color:#6FBF9F}</style>
 </head>
 <body>
-<p>Abriendo Finanzas Personales...</p>
-<p><a id="enlace" href="https://script.google.com/macros/s/AKfycbyhQVyel_THrg7cYEEumTFW-bLIXjzkNs0p71ojcrFIS_-92KZ1gaN5vS3ccF_anTdt/exec">Si no se abre, toca aquí</a></p>
-<script>location.replace(document.getElementById('enlace').href);</script>
+<p>Finanzas Personales</p>
+<p>Para instalarla: toca Compartir y luego Añadir a pantalla de inicio.</p>
+<p><a id="enlace" href="https://script.google.com/macros/s/AKfycbyhQVyel_THrg7cYEEumTFW-bLIXjzkNs0p71ojcrFIS_-92KZ1gaN5vS3ccF_anTdt/exec">Abrir ahora</a></p>
+<script>
+if (window.navigator.standalone) {
+  location.replace(document.getElementById('enlace').href);
+}
+</script>
 </body>
 </html>
